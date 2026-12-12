@@ -1,4 +1,4 @@
-<img align="right" src="PEGA_AQUI_EL_ENLACE_DIRECTO_DE_TENOR.gif" alt="Hakari Dance" width="210"/>
+<img align="right" src="./hakari.gif" alt="Hakari Dance" width="210"/>
 
 ### Hi, I'm Redi 👋
 
