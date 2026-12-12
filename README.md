@@ -1,6 +1,6 @@
 <img align="right" src="./hakari.gif" alt="Hakari Dance" width="210"/>
 
-### Hi, I'm Redi 👋
+### Heyaa, I'm Redi 
 
 First-year Computer Science student (**B.U.T. Informatique**) at IUT de Castres, France. I focus on **backend development, algorithms, and Linux environments**—building software from scratch to understand how things work under the hood.
 
