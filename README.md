@@ -26,4 +26,5 @@ First-year Computer Science student (**B.U.T. Informatique**) at IUT de Castres,
 
 - **[Chess-Java](https://github.com/RediSlayer/Chess-Java)** — Full chess engine and GUI built from scratch in Java Swing, implementing OOP piece hierarchies, special rules (castling, promotion), and custom assets.
 - **[Sudoku](https://github.com/RediSlayer/Sudoku)** — Dynamic 9x9 Sudoku generator and solver using recursive backtracking and uniqueness validation.
+- **[Raycasting](https://github.com/RediSlayer/Raycasting)** — Pseudo-3D world built from scratch in C that runs entirely in the terminal.
 
